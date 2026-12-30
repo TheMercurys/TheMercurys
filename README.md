@@ -21,7 +21,7 @@ services. I like code that is clean, documented and useful to other people.
 
 <div align="center">
 
-<img src="technologies.svg" alt="Python, Django, PHP, Yii2, JavaScript, htmx, Bootstrap, PostgreSQL, MariaDB, Linux, nginx, Vagrant" width="100%">
+<img src="technologies.svg" alt="Python, Django, PHP, Yii2, JavaScript, Node.js, HTML5, CSS, htmx, Bootstrap, C#, C++, PostgreSQL, MariaDB, SQLite, Linux, nginx, Vagrant" width="100%">
 
 </div>
 
@@ -29,7 +29,7 @@ services. I like code that is clean, documented and useful to other people.
 
 <div align="center">
 
-<img src="tools.svg" alt="VS Code, Git, GitHub, VirtualBox, PowerShell, Notepad++" width="100%">
+<img src="tools.svg" alt="VS Code, Notepad++, Git, GitHub, HeidiSQL, VirtualBox, PowerShell, Claude, Ollama" width="100%">
 
 </div>
 
