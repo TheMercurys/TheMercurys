@@ -1,15 +1,6 @@
 <div align="center">
 
-# Hola, soy Mercurys 👋
-
-**Desarrollador web · Gamer**
-
-![Python](https://img.shields.io/badge/Python-0B1622?logo=python&logoColor=22E0E6)
-![Django](https://img.shields.io/badge/Django-0B1622?logo=django&logoColor=22E0E6)
-![PHP](https://img.shields.io/badge/PHP-0B1622?logo=php&logoColor=22E0E6)
-![JavaScript](https://img.shields.io/badge/JavaScript-0B1622?logo=javascript&logoColor=22E0E6)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B1622?logo=postgresql&logoColor=22E0E6)
-![Linux](https://img.shields.io/badge/Linux-0B1622?logo=linux&logoColor=22E0E6)
+<img src="banner.svg" alt="Mercurys" width="100%">
 
 </div>
 
@@ -20,12 +11,11 @@ servicios. Me gusta el código ordenado, documentado y útil para otras personas
 
 ## Tecnologías
 
-| Área | Herramientas |
-|---|---|
-| Backend | Python, Django, PHP, Yii2 |
-| Frontend | JavaScript, htmx, Bootstrap |
-| Bases de datos | PostgreSQL, MariaDB |
-| Servidores | Linux, nginx, Vagrant |
+<div align="center">
+
+<img src="tecnologias.svg" alt="Tecnologías: Python, Django, PHP, Yii2, JavaScript, htmx, Bootstrap, PostgreSQL, MariaDB, Linux, nginx, Vagrant" width="100%">
+
+</div>
 
 ## Ahora mismo
 
