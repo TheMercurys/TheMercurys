@@ -33,6 +33,14 @@ services. I like code that is clean, documented and useful to other people.
 
 </div>
 
+## How I use AI
+
+<div align="center">
+
+<img src="ai.svg" alt="Claude, primary AI: planning, coding, testing and documentation. Local LLMs, support: several models on Ollama, running on my own PC. Me, in control: I set the rules, make the decisions and approve." width="100%">
+
+</div>
+
 ## Right now
 
 - Migrating a management system from Yii2 to Django.
