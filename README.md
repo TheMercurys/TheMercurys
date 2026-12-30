@@ -25,6 +25,14 @@ services. I like code that is clean, documented and useful to other people.
 
 </div>
 
+## Tools
+
+<div align="center">
+
+<img src="tools.svg" alt="VS Code, Git, GitHub, VirtualBox, PowerShell, Notepad++" width="100%">
+
+</div>
+
 ## Right now
 
 - Migrating a management system from Yii2 to Django.
